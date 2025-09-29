@@ -1,0 +1,1178 @@
+[
+  {
+    "id": 1,
+    "rto_code": "TN-01\n",
+    "location": "Chennai (Central): Ayanavaram\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai North\n",
+    "Annotations": "SETC & MTC busses are registered here under TN 01 N XXXX.\n"
+  },
+  {
+    "id": 2,
+    "rto_code": "TN-02\n",
+    "location": "Chennai (North West): Anna Nagar\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 3,
+    "rto_code": "TN-03\n",
+    "location": "Chennai (North East): Tondiarpet\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 4,
+    "rto_code": "TN-04\n",
+    "location": "Chennai (East): Royapuram\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 5,
+    "rto_code": "TN-05\n",
+    "location": "Chennai (North): Kolathur\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 6,
+    "rto_code": "TN-06\n",
+    "location": "Chennai (South East): Mandavelli\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 7,
+    "rto_code": "TN-07\n",
+    "location": "Chennai (South): Adyar\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 8,
+    "rto_code": "TN-09\n",
+    "location": "Chennai (West): K. K. Nagar\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 9,
+    "rto_code": "TN-10\n",
+    "location": "Chennai (South West): Virugambakkam\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 10,
+    "rto_code": "TN-11\n",
+    "location": "Tambaram\n",
+    "Zone": "Chengalpattu\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 11,
+    "rto_code": "TN-12\n",
+    "location": "Poonamallee\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 12,
+    "rto_code": "TN-13\n",
+    "location": "Ambattur\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 13,
+    "rto_code": "TN-14\n",
+    "location": "Sholinganallur\n",
+    "Zone": "Chengalpattu\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 14,
+    "rto_code": "TN-15\n",
+    "location": "Ulundurpet\n",
+    "Zone": "Kallakurichi\n",
+    "district": "Villupuram\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 15,
+    "rto_code": "TN-15M\n",
+    "location": "Kallakurichi\n",
+    "Zone": "Kallakurichi\n",
+    "district": "Villupuram\n",
+    "Annotations": "Shared series with Ulunderpettai\n"
+  },
+  {
+    "id": 16,
+    "rto_code": "TN-16\n",
+    "location": "Tindivanam\n",
+    "Zone": "Villupuram\n",
+    "district": "Villupuram\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 17,
+    "rto_code": "TN-16Z\n",
+    "location": "Gingee\n",
+    "Zone": "Villupuram\n",
+    "district": "Villupuram\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 18,
+    "rto_code": "TN-18\n",
+    "location": "Red Hills\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 19,
+    "rto_code": "TN-18Y\n",
+    "location": "Gummidipoondi\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 20,
+    "rto_code": "TN-19\n",
+    "location": "Chengalpattu\n",
+    "Zone": "Chengalpattu\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 21,
+    "rto_code": "TN-19Y\n",
+    "location": "Thirukazhugundram\n",
+    "Zone": "Chengalpattu\n",
+    "district": "Chennai South\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 22,
+    "rto_code": "TN-19Z\n",
+    "location": "Madurantakam\n",
+    "Zone": "Chengalpattu\n",
+    "district": "Chennai South\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 23,
+    "rto_code": "TN-20\n",
+    "location": "Tiruvallur\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "TNSTC-Villupuram / Thiruvallur Region busses are registered here under TN 20 N XXXX.\n"
+  },
+  {
+    "id": 24,
+    "rto_code": "TN-20X\n",
+    "location": "Thiruthani\n",
+    "Zone": "Tiruvallur\n",
+    "district": "Chennai North\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 25,
+    "rto_code": "TN-21\n",
+    "location": "Kanchipuram\n",
+    "Zone": "Kanchipuram\n",
+    "district": "Chennai South\n",
+    "Annotations": "TNSTC-Villupuram / Kanchipuram Region busses are registered here under TN 21 N XXXX.\n"
+  },
+  {
+    "id": 26,
+    "rto_code": "TN-22\n",
+    "location": "Meenambakkam\n",
+    "Zone": "Chennai\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 27,
+    "rto_code": "TN-23\n",
+    "location": "Vellore\n",
+    "Zone": "Vellore\n",
+    "district": "Vellore\n",
+    "Annotations": "TNSTC-Villupuram / Vellore Region busses are registered here under TN 23 N XXXX.\n"
+  },
+  {
+    "id": 28,
+    "rto_code": "TN-23T\n",
+    "location": "Gudiyatham\n",
+    "Zone": "Vellore\n",
+    "district": "Vellore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 29,
+    "rto_code": "TN-24\n",
+    "location": "Krishnagiri\n",
+    "Zone": "Krishnagiri\n",
+    "district": "Vellore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 30,
+    "rto_code": "TN-25\n",
+    "location": "Thiruvannamalai\n",
+    "Zone": "Thiruvannamalai\n",
+    "district": "Villupuram\n",
+    "Annotations": "TNSTC-Villupuram / Thiruvannamalai Region busses are registered here under TN 25 N XXXX.\n"
+  },
+  {
+    "id": 31,
+    "rto_code": "TN-27\n",
+    "location": "Salem\n",
+    "Zone": "Salem\n",
+    "district": "\n",
+    "Annotations": "Not in use\n"
+  },
+  {
+    "id": 32,
+    "rto_code": "TN-28\n",
+    "location": "Namakkal (North)\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 33,
+    "rto_code": "TN-28Z\n",
+    "location": "Rasipuram\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 34,
+    "rto_code": "TN-29\n",
+    "location": "Dharmapuri\n",
+    "Zone": "Dharmapuri\n",
+    "district": "Salem\n",
+    "Annotations": "TNSTC-Salem / Dharmapuri Region busses are registered here under TN 29 N XXXX.\n"
+  },
+  {
+    "id": 35,
+    "rto_code": "TN-29W\n",
+    "location": "Palacode\n",
+    "Zone": "Dharmapuri\n",
+    "district": "Salem\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 36,
+    "rto_code": "TN-29Z\n",
+    "location": "Harur\n",
+    "Zone": "Dharmapuri\n",
+    "district": "Salem\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 37,
+    "rto_code": "TN-30\n",
+    "location": "Salem (West)\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "TNSTC-Salem / Salem Region busses are registered here under TN 30 N XXXX.\n"
+  },
+  {
+    "id": 38,
+    "rto_code": "TN-30W\n",
+    "location": "Omalur\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 39,
+    "rto_code": "TN-31\n",
+    "location": "Cuddalore\n",
+    "Zone": "Cuddalore\n",
+    "district": "Villupuram\n",
+    "Annotations": "TNSTC-Villupuram / Cuddalore Region busses are registered here under TN 31 N XXXX.\n"
+  },
+  {
+    "id": 40,
+    "rto_code": "TN-31Y\n",
+    "location": "Neyveli\n",
+    "Zone": "Cuddalore\n",
+    "district": "Villupuram\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 41,
+    "rto_code": "TN-31Z\n",
+    "location": "Panruti\n",
+    "Zone": "Cuddalore\n",
+    "district": "Villupuram\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 42,
+    "rto_code": "TN-32\n",
+    "location": "Villupuram\n",
+    "Zone": "Villupuram\n",
+    "district": "Villupuram\n",
+    "Annotations": "TNSTC-Villupuram / Villupuram Region busses are registered here under TN 32 N XXXX.\n"
+  },
+  {
+    "id": 43,
+    "rto_code": "TN-33\n",
+    "location": "Erode (East)\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "TNSTC-Coimbatore / Erode Region busses are registered here under TN 33 N XXXX.\n"
+  },
+  {
+    "id": 44,
+    "rto_code": "TN-34\n",
+    "location": "Tiruchengode\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 45,
+    "rto_code": "TN-34M\n",
+    "location": "Kumarapalayam\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "Shared series with Tiruchengode\n"
+  },
+  {
+    "id": 46,
+    "rto_code": "TN-36\n",
+    "location": "Gobichettipalayam\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 47,
+    "rto_code": "TN-36W\n",
+    "location": "Bhavani\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 48,
+    "rto_code": "TN-36Z\n",
+    "location": "Sathyamangalam\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 49,
+    "rto_code": "TN-37\n",
+    "location": "Coimbatore (South)\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 50,
+    "rto_code": "TN-37Z\n",
+    "location": "Sulur\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 51,
+    "rto_code": "TN-38\n",
+    "location": "Coimbatore (North)\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "TNSTC-Coimbatore / Coimbatore Region busses are registered here under TN 38 N XXXX.\n"
+  },
+  {
+    "id": 52,
+    "rto_code": "TN-39\n",
+    "location": "Tirupur (North)\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "TNSTC-Coimbatore / Tirupur Region busses are registered here under TN 39 N XXXX.\n"
+  },
+  {
+    "id": 53,
+    "rto_code": "TN-39Z\n",
+    "location": "Avinashi\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 54,
+    "rto_code": "TN-40\n",
+    "location": "Mettupalayam\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 55,
+    "rto_code": "TN-41\n",
+    "location": "Pollachi\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 56,
+    "rto_code": "TN-41W\n",
+    "location": "Valparai\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 57,
+    "rto_code": "TN-42\n",
+    "location": "Tirupur (South)\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 58,
+    "rto_code": "TN-42Y\n",
+    "location": "Kangayam\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 59,
+    "rto_code": "TN-43\n",
+    "location": "Ooty\n",
+    "Zone": "Nilgiris\n",
+    "district": "Coimbatore\n",
+    "Annotations": "TNSTC-Coimbatore / Ooty Region busses are registered here under TN 43 N XXXX.\n"
+  },
+  {
+    "id": 60,
+    "rto_code": "TN-43Z\n",
+    "location": "Gudalur\n",
+    "Zone": "Nilgiris\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 61,
+    "rto_code": "TN-45\n",
+    "location": "Tiruchirapalli (West)\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Tnstc-Kumbakonam / Tiruchirapalli Region busses are registered here under TN 45 N XXXX.\n"
+  },
+  {
+    "id": 62,
+    "rto_code": "TN-45Z\n",
+    "location": "Manapparai\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 63,
+    "rto_code": "TN-46\n",
+    "location": "Perambalur\n",
+    "Zone": "Perambalur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 64,
+    "rto_code": "TN-47\n",
+    "location": "Karur\n",
+    "Zone": "Karur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 65,
+    "rto_code": "TN-47X\n",
+    "location": "Manmangalam\n",
+    "Zone": "Karur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 66,
+    "rto_code": "TN-47Y\n",
+    "location": "Aravakurichi\n",
+    "Zone": "Karur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 67,
+    "rto_code": "TN-47Z\n",
+    "location": "Kulithalai\n",
+    "Zone": "Karur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 68,
+    "rto_code": "TN-48\n",
+    "location": "Srirangam\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 69,
+    "rto_code": "TN-48X\n",
+    "location": "Lalgudi\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 70,
+    "rto_code": "TN-48Y\n",
+    "location": "Musiri\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 71,
+    "rto_code": "TN-48Z\n",
+    "location": "Thuraiyur\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 72,
+    "rto_code": "TN-49\n",
+    "location": "Thanjavur\n",
+    "Zone": "Thanjavur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 73,
+    "rto_code": "TN-49Y\n",
+    "location": "Pattukottai\n",
+    "Zone": "Thanjavur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 74,
+    "rto_code": "TN-50\n",
+    "location": "Tiruvarur\n",
+    "Zone": "Tiruvarur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 75,
+    "rto_code": "TN-50Y\n",
+    "location": "Thiruthuraipoondi\n",
+    "Zone": "Tiruvarur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 76,
+    "rto_code": "TN-50Z\n",
+    "location": "Mannargudi\n",
+    "Zone": "Tiruvarur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 77,
+    "rto_code": "TN-51\n",
+    "location": "Nagapattinam\n",
+    "Zone": "Nagapattinam\n",
+    "district": "Thanjavur\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 78,
+    "rto_code": "TN-52\n",
+    "location": "Sankagiri\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 79,
+    "rto_code": "TN-54\n",
+    "location": "Salem (East)\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 80,
+    "rto_code": "TN-55\n",
+    "location": "Pudukottai\n",
+    "Zone": "Pudukottai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "TNSTC-Kumbakonam / Pudukottai Region busses are registered here under TN 55 N XXXX.\n"
+  },
+  {
+    "id": 81,
+    "rto_code": "TN-55BQ\n",
+    "location": "Alangudi\n",
+    "Zone": "Pudukottai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 82,
+    "rto_code": "TN-55Y\n",
+    "location": "Iluppur\n",
+    "Zone": "Pudukottai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 83,
+    "rto_code": "TN-55Z\n",
+    "location": "Aranthangi\n",
+    "Zone": "Pudukottai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 84,
+    "rto_code": "TN-56\n",
+    "location": "Perundurai\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 85,
+    "rto_code": "TN-57\n",
+    "location": "Dindigul\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "TNSTC-Madurai / Dindigul region busses are registered here under TN 57 N XXXX.\n"
+  },
+  {
+    "id": 86,
+    "rto_code": "TN-57W\n",
+    "location": "Natham\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 87,
+    "rto_code": "TN-57V\n",
+    "location": "Vedasandur\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 88,
+    "rto_code": "TN-57W\n",
+    "location": "Batlagundu\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 89,
+    "rto_code": "TN-58\n",
+    "location": "Madurai (South)\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "TNSTC-Madurai / Madurai region busses are registered here under TN 58 N XXXX.\n"
+  },
+  {
+    "id": 90,
+    "rto_code": "TN-58Y\n",
+    "location": "Usilampatti\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 91,
+    "rto_code": "TN-58Z\n",
+    "location": "Thirumangalam\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 92,
+    "rto_code": "TN-59\n",
+    "location": "Madurai (North)\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 93,
+    "rto_code": "TN-59V\n",
+    "location": "Vadipatti\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 94,
+    "rto_code": "TN-59Z\n",
+    "location": "Melur\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 95,
+    "rto_code": "TN-60\n",
+    "location": "Theni\n",
+    "Zone": "Theni\n",
+    "district": "Madurai\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 96,
+    "rto_code": "TN-60Z\n",
+    "location": "Uthamapalayam\n",
+    "Zone": "Theni\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 97,
+    "rto_code": "TN-61\n",
+    "location": "Ariyalur\n",
+    "Zone": "Ariyalur\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 98,
+    "rto_code": "TN-63\n",
+    "location": "Sivaganga\n",
+    "Zone": "Sivaganga\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 99,
+    "rto_code": "TN-63Z\n",
+    "location": "Karaikudi\n",
+    "Zone": "Sivaganga\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "Unit office of the RTO. TNSTC-Kumbakonam / Karaikudi region busses are registered here under TN 63 N XXXX.\n"
+  },
+  {
+    "id": 100,
+    "rto_code": "TN-64\n",
+    "location": "Madurai (Central)\n",
+    "Zone": "Madurai\n",
+    "district": "Madurai\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 101,
+    "rto_code": "TN-65\n",
+    "location": "Ramanathapuram\n",
+    "Zone": "Ramanathapuram\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 102,
+    "rto_code": "TN-65Z\n",
+    "location": "Paramakudi\n",
+    "Zone": "Ramanathapuram\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 103,
+    "rto_code": "TN-66\n",
+    "location": "Coimbatore (Central)\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 104,
+    "rto_code": "TN-67\n",
+    "location": "Virudhunagar\n",
+    "Zone": "Virudhunagar\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "TNSTC-Madurai / Virudhunagar Region busses are registered here under TN 67 N XXXX.\n"
+  },
+  {
+    "id": 105,
+    "rto_code": "TN-67W\n",
+    "location": "Aruppukottai\n",
+    "Zone": "Virudhunagar\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 106,
+    "rto_code": "TN-68\n",
+    "location": "Kumbakonam\n",
+    "Zone": "Thanjavur\n",
+    "district": "Thanjavur\n",
+    "Annotations": "TNSTC-Kumbakonam / Kumbakonam Region busses are registered here under TN 68 N XXXX.\n"
+  },
+  {
+    "id": 107,
+    "rto_code": "TN-69\n",
+    "location": "Thoothukudi\n",
+    "Zone": "Thoothukudi\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 108,
+    "rto_code": "TN-70\n",
+    "location": "Hosur\n",
+    "Zone": "Krishnagiri\n",
+    "district": "Vellore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 109,
+    "rto_code": "TN-72\n",
+    "location": "Tirunelveli\n",
+    "Zone": "Tirunelveli\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "TNSTC-Tirunelveli / Tirunelveli Region busses are registered here under TN 72 N XXXX.\n"
+  },
+  {
+    "id": 110,
+    "rto_code": "TN-72V\n",
+    "location": "Valliyur\n",
+    "Zone": "Tirunelveli\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 111,
+    "rto_code": "TN-73\n",
+    "location": "Ranipet\n",
+    "Zone": "Ranipet\n",
+    "district": "Vellore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 112,
+    "rto_code": "TN-73Z\n",
+    "location": "Arakkonam\n",
+    "Zone": "Ranipet\n",
+    "district": "Vellore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 113,
+    "rto_code": "TN-74\n",
+    "location": "Nagercoil\n",
+    "Zone": "Kanniyakumari\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "TNSTC-Tirunelveli / Nagercoil region busses are registered here under TN 74 N XXXX.\n"
+  },
+  {
+    "id": 114,
+    "rto_code": "TN-75\n",
+    "location": "Marthandam\n",
+    "Zone": "Kanniyakumari\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 115,
+    "rto_code": "TN-76\n",
+    "location": "Tenkasi\n",
+    "Zone": "Tenkasi\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 116,
+    "rto_code": "TN-76Y\n",
+    "location": "Ambasamudram\n",
+    "Zone": "Tirunelveli\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 117,
+    "rto_code": "TN-77\n",
+    "location": "Attur\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 118,
+    "rto_code": "TN-77Z\n",
+    "location": "Vazhapadi\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 119,
+    "rto_code": "TN-78\n",
+    "location": "Dharapuram\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 120,
+    "rto_code": "TN-78M\n",
+    "location": "Udumalpet\n",
+    "Zone": "Tirupur\n",
+    "district": "Coimbatore\n",
+    "Annotations": "Shared series with Dharapuram\n"
+  },
+  {
+    "id": 121,
+    "rto_code": "TN-79\n",
+    "location": "Sankarankovil\n",
+    "Zone": "Tenkasi\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 122,
+    "rto_code": "TN-81\n",
+    "location": "Tiruchirapalli (East)\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 123,
+    "rto_code": "TN-81Z\n",
+    "location": "Thiruverumbur\n",
+    "Zone": "Tiruchirapalli\n",
+    "district": "Tiruchirapalli\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 124,
+    "rto_code": "TN-82\n",
+    "location": "Mayiladuthurai\n",
+    "Zone": "Mayiladuthurai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 125,
+    "rto_code": "TN-82Z\n",
+    "location": "Sirkazhi\n",
+    "Zone": "Mayiladuthurai\n",
+    "district": "Thanjavur\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 126,
+    "rto_code": "TN-83\n",
+    "location": "Vaniyambadi\n",
+    "Zone": "Thirupattur\n",
+    "district": "Vellore\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 127,
+    "rto_code": "TN-83M\n",
+    "location": "Thirupattur\n",
+    "Zone": "Thirupattur\n",
+    "district": "Vellore\n",
+    "Annotations": "Shared series with Vaniyambadi\n"
+  },
+  {
+    "id": 128,
+    "rto_code": "TN-83Y\n",
+    "location": "Ambur\n",
+    "Zone": "Thirupattur\n",
+    "district": "Vellore\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 129,
+    "rto_code": "TN-84\n",
+    "location": "Srivilliputhur\n",
+    "Zone": "Virudhunagar\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 130,
+    "rto_code": "TN-84U\n",
+    "location": "Rajapalayam\n",
+    "Zone": "Virudhunagar\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 131,
+    "rto_code": "TN-85\n",
+    "location": "Kundrathur\n",
+    "Zone": "Kanchipuram\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 132,
+    "rto_code": "TN-86\n",
+    "location": "Erode (West)\n",
+    "Zone": "Erode\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 133,
+    "rto_code": "TN-87\n",
+    "location": "Sriperumbudur\n",
+    "Zone": "Kanchipuram\n",
+    "district": "Chennai South\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 134,
+    "rto_code": "TN-88\n",
+    "location": "Namakkal (South)\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 135,
+    "rto_code": "TN-88Z\n",
+    "location": "Paramathi Velur\n",
+    "Zone": "Namakkal\n",
+    "district": "Erode\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 136,
+    "rto_code": "TN-90\n",
+    "location": "Salem (South)\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 137,
+    "rto_code": "TN-91\n",
+    "location": "Chidambaram\n",
+    "Zone": "Cuddalore\n",
+    "district": "Villupuram\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 138,
+    "rto_code": "TN-91Z\n",
+    "location": "Virudhachalam\n",
+    "Zone": "Cuddalore\n",
+    "district": "Villupuram\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 139,
+    "rto_code": "TN-92\n",
+    "location": "Thiruchendur\n",
+    "Zone": "Thoothukudi\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 140,
+    "rto_code": "TN-93\n",
+    "location": "Mettur\n",
+    "Zone": "Salem\n",
+    "district": "Salem\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 141,
+    "rto_code": "TN-94\n",
+    "location": "Palani\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 142,
+    "rto_code": "TN-94Z\n",
+    "location": "Oddanchatram\n",
+    "Zone": "Dindigul\n",
+    "district": "Madurai\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 143,
+    "rto_code": "TN-95\n",
+    "location": "Sivakasi\n",
+    "Zone": "Virudhunagar\n",
+    "district": "Virudhunagar\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 144,
+    "rto_code": "TN-96\n",
+    "location": "Kovilpatti\n",
+    "Zone": "Thoothukudi\n",
+    "district": "Tirunelveli\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 145,
+    "rto_code": "TN-97\n",
+    "location": "Arani\n",
+    "Zone": "Tiruvannamalai\n",
+    "district": "Villupuram\n",
+    "Annotations": "\n"
+  },
+  {
+    "id": 146,
+    "rto_code": "TN-97Z\n",
+    "location": "Cheyyar\n",
+    "Zone": "Tiruvannamalai\n",
+    "district": "Villupuram\n",
+    "Annotations": "Unit office of the RTO\n"
+  },
+  {
+    "id": 147,
+    "rto_code": "TN-99\n",
+    "location": "Coimbatore (West)\n",
+    "Zone": "Coimbatore\n",
+    "district": "Coimbatore\n",
+    "Annotations": "\n"
+  }
+]
